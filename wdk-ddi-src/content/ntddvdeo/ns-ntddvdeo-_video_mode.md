@@ -63,9 +63,9 @@ Is the mode that the miniport driver should set if possible. In addition, the tw
 
 
 
-#### VIDEO_MODE_ZERO_MEMORY
+#### VIDEO_MODE_NO_ZERO_MEMORY
 
-Indicates that the miniport driver should zero the video memory in conjunction with the mode set.
+Indicates that the miniport driver should not zero the video memory in conjunction with the mode set.
 
 
 
